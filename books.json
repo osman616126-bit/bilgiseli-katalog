@@ -1,1 +1,29 @@
-[ { "id": "kasagi-01", "title": "Kaşağı", "author": "Ömer Seyfettin", "format": "txt", "language": "TR", "description": "Ömer Seyfettin'in klasikleşmiş çocukluk öyküsü.", "url": "https://KULLANICI_ADIN.github.io/bilgiseli-katalog/books/omer-seyfettin-kasagi.txt" } ]
+[
+  {
+    "id": "kasagi-01",
+    "title": "Kaşağı",
+    "author": "Ömer Seyfettin",
+    "format": "txt",
+    "language": "TR",
+    "description": "Ömer Seyfettin'in klasikleşmiş çocukluk öyküsü.",
+    "url": "https://osman616126-bit.github.io/bilgiseli-katalog/books/omer-seyfettin-kasagi.txt"
+  },
+  {
+    "id": "yuksek-okceler-02",
+    "title": "Yüksek Ökçeler",
+    "author": "Ömer Seyfettin",
+    "format": "txt",
+    "language": "TR",
+    "description": "Hatice Hanım'ın yüksek ökçeli ayakkabılarıyla değişen hayatını anlatan mizahi öykü.",
+    "url": "https://osman616126-bit.github.io/bilgiseli-katalog/books/omer-seyfettin-yuksek-okceler.txt"
+  },
+  {
+    "id": "diyet-03",
+    "title": "Diyet",
+    "author": "Ömer Seyfettin",
+    "format": "txt",
+    "language": "TR",
+    "description": "Koca Ali'nin onur ve özgürlük mücadelesini anlatan unutulmaz öykü.",
+    "url": "https://osman616126-bit.github.io/bilgiseli-katalog/books/omer-seyfettin-diyet.txt"
+  }
+]
